@@ -1,6 +1,6 @@
 ---
 id: "bumas"
-num: "04"
+num: "05"
 title: "Bumas"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"
