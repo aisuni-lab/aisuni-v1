@@ -1,6 +1,6 @@
 ---
 id: "ignitia"
-num: "09"
+num: "10"
 title: "Ignitia"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"

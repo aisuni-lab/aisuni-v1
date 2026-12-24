@@ -1,6 +1,6 @@
 ---
 id: "liminals"
-num: "08"
+num: "09"
 title: "Liminals"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"
