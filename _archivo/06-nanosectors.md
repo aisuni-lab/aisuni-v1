@@ -1,6 +1,6 @@
 ---
 id: "nanosectors"
-num: "06"
+num: "07"
 title: "Nanosectors"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"

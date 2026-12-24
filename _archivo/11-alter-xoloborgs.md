@@ -1,6 +1,6 @@
 ---
 id: "alter-xoloborgs"
-num: "11"
+num: "12"
 title: "Alter-Xoloborgs"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"

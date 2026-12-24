@@ -1,6 +1,6 @@
 ---
 id: "glitchtober"
-num: "13"
+num: "14"
 title: "Glitchtober"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"
