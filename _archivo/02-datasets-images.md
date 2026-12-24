@@ -1,7 +1,7 @@
 ---
 id: "datasets-images"
 num: "02"
-title: "Datasets images"
+title: "Datasets from Images"
 category: "Procesos"
 categoryTag: "Algoritmos & procesos"
 year: "2020–2022"
@@ -36,7 +36,7 @@ media:
 
 ## Concepto
 
-*Datasets images* documenta una serie de conjuntos de imágenes creados entre 2020 y 2022 para el entrenamiento de modelos de inteligencia artificial. Cada dataset reúne entre 1.000 y 5.000 imágenes, según su complejidad, a partir de selecciones manuales y procesos de creación con herramientas digitales.
+*Datasets from Images* documenta una serie de conjuntos de imágenes creados entre 2020 y 2022 para el entrenamiento de modelos de inteligencia artificial. Cada dataset reúne entre 1.000 y 5.000 imágenes, según su complejidad, a partir de selecciones manuales y procesos de creación con herramientas digitales.
 
 Las exploraciones abarcan formas orgánicas presentes en fotografías de hojas, gráficos generados con TouchDesigner, registros topográficos y animaciones realizadas mediante live coding. Las capturas reunidas aquí muestran una fracción de cada conjunto, como referencia de su diversidad visual.
 
