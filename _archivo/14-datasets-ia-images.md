@@ -1,6 +1,6 @@
 ---
 id: "datasets-ia-images"
-num: "14"
+num: "15"
 title: "Datasets + IA images"
 category: "Procesos"
 categoryTag: "Algoritmos & procesos"

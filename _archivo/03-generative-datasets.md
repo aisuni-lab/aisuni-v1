@@ -1,6 +1,6 @@
 ---
 id: "generative-datasets"
-num: "03"
+num: "04"
 title: "Generative Datasets"
 category: "Procesos"
 categoryTag: "Algoritmos & procesos"

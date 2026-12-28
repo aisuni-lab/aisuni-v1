@@ -1,6 +1,6 @@
 ---
 id: "ownmylab"
-num: "12"
+num: "13"
 title: "ownmylab"
 category: "Algoritmos"
 categoryTag: "Algoritmos, procesos, collage"

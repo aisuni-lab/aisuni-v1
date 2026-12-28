@@ -1,6 +1,6 @@
 ---
 id: "datasets-images"
-num: "02"
+num: "03"
 title: "Datasets from Images"
 category: "Procesos"
 categoryTag: "Algoritmos & procesos"
