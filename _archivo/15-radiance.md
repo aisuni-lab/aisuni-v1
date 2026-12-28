@@ -1,6 +1,6 @@
 ---
 id: "radiance"
-num: "18"
+num: "19"
 title: "Radiance"
 category: "Algoritmos"
 categoryTag: "Algoritmos & procesos"
